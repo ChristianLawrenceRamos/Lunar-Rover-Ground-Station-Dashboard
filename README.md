@@ -40,7 +40,17 @@ src/
 ├── logic/
 │   └── roverSimulator.ts
 └── index.css            # Mission-control styling
+
+matlab/
+├── Turret_Tracking_Sim_Matlab.m   # AE149 Case 2 turret tracking simulation
+└── README.md                      # MATLAB setup and usage
 ```
+
+## MATLAB Turret Tracking Simulation
+
+This repository also includes an **AE149 Project 5, Case 2** MATLAB simulation for delayed turret tracking with quaternion analysis.
+
+See [`matlab/README.md`](matlab/README.md) for setup and run instructions.
 
 ## License
 
